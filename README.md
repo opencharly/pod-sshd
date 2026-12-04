@@ -54,7 +54,7 @@ reachable `127.0.0.1:${HOST_PORT:2222}`.
 - `charly.yml` — the `sshd:` candy entity (description, `env_accept`, `package`,
   per-distro sections, `port`, `service`, `plan`) plus its `skill:` entity.
 - `sshd-wrapper` — the launcher copied to `/usr/local/bin`.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
