@@ -1,6 +1,6 @@
 ---
 name: sshd
-description: 'OpenSSH server and client on port 22 for remote access.
+description: 'OpenSSH server and client on port 2222 for remote access.
 
   Use when working with SSH access, remote login, or sshd configuration in containers/VMs.'
 ---
@@ -11,7 +11,7 @@ description: 'OpenSSH server and client on port 22 for remote access.
 
 | Property | Value |
 |----------|-------|
-| Ports | 22 |
+| Ports | 2222 |
 | Install files | `charly.yml` |
 
 ## Packages
@@ -144,6 +144,6 @@ caught during `charly-arch` bring-up. See `/charly-check:check` Authoring Gotcha
 Use when the user asks about:
 
 - SSH server setup in containers or VMs
-- Port 22 configuration
+- Port 2222 configuration
 - OpenSSH server/client packages
 - Remote access to bootc images
