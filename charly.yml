@@ -28,8 +28,9 @@ sshd:
                 package:
                     - openssh-server
                     - openssh-client
-        port:
-            - tcp:2222
+        provide:
+            endpoint:
+                port-2222: {port: 2222}
         service:
             - name: sshd
               use_packaged: sshd.service
@@ -130,5 +131,5 @@ sshd-skill:
         family: coder
         owner: sshd
         description: |-
-            OpenSSH server and client on port 22 for remote access.
+            OpenSSH server and client on port 2222 for remote access.
             Use when working with SSH access, remote login, or sshd configuration in containers/VMs.

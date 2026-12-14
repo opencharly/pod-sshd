@@ -13,7 +13,7 @@ account at `/etc/sudoers.d/charly-user`.
 
 | Property | Value |
 |---|---|
-| Port | `tcp:2222` |
+| Port | `2222` |
 | Service | `sshd` (`/usr/local/bin/sshd-wrapper`, `restart: always`, priority 3) |
 | Env (accepted) | `SSH_AUTHORIZED_KEYS` — public key(s) for authorized access |
 | Packages | `openssh-server` + `openssh-clients` (RPM/deb), `openssh` (pac), `sudo` |
@@ -52,7 +52,7 @@ reachable `127.0.0.1:${HOST_PORT:2222}`.
 ## Layout
 
 - `charly.yml` — the `sshd:` candy entity (description, `env_accept`, `package`,
-  per-distro sections, `port`, `service`, `plan`) plus its `skill:` entity.
+  per-distro sections, `provide`, `service`, `plan`) plus its `skill:` entity.
 - `sshd-wrapper` — the launcher copied to `/usr/local/bin`.
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.

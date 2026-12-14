@@ -7,7 +7,7 @@ account. The candy lives in `charly.yml` at the repo root plus its wrapper.
 Canonical files:
 
 - `charly.yml` — the `sshd:` candy entity (description, `env_accept`, `package`,
-  `distro`, `port`, `service`, `plan`) and its `skill:` entity.
+  `distro`, `provide`, `service`, `plan`) and its `skill:` entity.
 - `sshd-wrapper` — the launcher copied to `/usr/local/bin`.
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.
